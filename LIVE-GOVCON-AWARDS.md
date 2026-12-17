@@ -2,7 +2,7 @@
 
 Auto-updated daily snapshot of newly obligated multi-million-dollar US federal IT, software, cybersecurity, R&D, and engineering contract awards from the official **USAspending.gov API v2** (`NAICS 541511, 541512, 541513, 541519, 541330, 541715, 518210`).
 
-- **Updated (UTC):** `2026-12-17T16:30:39Z`
+- **Updated (UTC):** `2026-12-17T16:32:05Z`
 - **Lookback Window:** Last `30` days (`min >= $500,000`, new contract awards)
 - **Tracked Awards:** `30` | **Mega-Awards ($10M+):** `13` | **Active Recompete Window (30-540d):** `30`
 - **Combined Obligation Value:** **$387,737,826**
